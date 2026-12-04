@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#591c2c">
+  <title>12 noches contigo, Aimé ❤️</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="hero">
+    <div class="ornament">✦ ✧ ✦</div>
+    <p class="eyebrow">UN REGALO HECHO CON AMOR</p>
+    <h1>12 noches<br>contigo, Aimé</h1>
+    <p class="subtitle">
+      Doce pequeños capítulos de algo que significa mucho para mí.
+    </p>
+    <div class="hero-seal">A</div>
+    <p class="intro">
+      Hay regalos que se envuelven con papel.
+      Este está hecho de recuerdos, palabras y amor.
+    </p>
+    <a href="#cartas" class="start-button">Descubrir nuestro regalo ↓</a>
+  </header>
+
+  <main>
+    <section class="section-heading" id="cartas">
+      <p class="eyebrow">DEL 25 DE DICIEMBRE AL 5 DE ENERO</p>
+      <h2>Un sobre para cada noche</h2>
+      <p>Cada día tiene una pequeña sorpresa esperándote.</p>
+    </section>
+
+    <div id="letter-grid" class="letter-grid"></div>
+
+    <section id="letter-view" class="letter-view" hidden>
+      <button id="close-letter" class="close-button">
+        ← Volver a los sobres
+      </button>
+      <article class="paper">
+        <p class="eyebrow" id="letter-date"></p>
+        <h2 id="letter-title"></h2>
+        <img id="letter-photo" class="letter-photo" alt="Un recuerdo especial" hidden>
+        <div id="letter-content" class="letter-content"></div>
+        <p class="signature">Con todo mi cariño ❤️</p>
+      </article>
+    </section>
+
+    <section class="final-section" id="final">
+      <div class="final-star">✧</div>
+      <p class="eyebrow">6 DE ENERO</p>
+      <h2>Una última sorpresa, Aimé</h2>
+      <p>Hay cosas que merecen un capítulo especial.</p>
+      <button id="final-button" class="start-button" disabled>
+        Todavía no es el momento
+      </button>
+      <div id="final-message" class="final-message" hidden></div>
+    </section>
+  </main>
+
+  <footer>
+    Hecho con amor, especialmente para Aimé. ❤️
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
